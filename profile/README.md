@@ -35,8 +35,9 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="360" valign="top"><br /><b>CastleBomb</b><br /><sub>Raise a walled town, drag your siege engines across the map and knock down the other king’s castle.</sub><br /><sub>Game · macOS</sub><br /><sub>🟠&nbsp;In development</sub><br /><br /></td>
-    <td align="center" width="360" valign="top"><br /><b>Turret Garden</b><br /><sub>A tower defence across ten worlds: set your turrets, step into the street and stop the Convoy.</sub><br /><sub>Game · macOS</sub><br /><sub>🟠&nbsp;In development</sub><br /><br /></td>
+    <td align="center" width="240" valign="top"><br /><b>CastleBomb</b><br /><sub>Raise a walled town, drag your siege engines across the map and knock down the other king’s castle.</sub><br /><sub>Game · macOS</sub><br /><sub>🟠&nbsp;In development</sub><br /><br /></td>
+    <td align="center" width="240" valign="top"><br /><b>Turret Garden</b><br /><sub>A tower defence across ten worlds: set your turrets, step into the street and stop the Convoy.</sub><br /><sub>Game · macOS</sub><br /><sub>🟠&nbsp;In development</sub><br /><br /></td>
+    <td align="center" width="240" valign="top"><br /><b>TissByte Gaming Studio</b><br /><sub>An AI game studio: specialised agents, one pipeline and a visual quality bar.</sub><br /><sub>Experiment</sub><br /><sub>🟣&nbsp;In the lab</sub><br /><br /></td>
   </tr>
 </table>
 
