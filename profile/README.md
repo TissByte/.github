@@ -4,7 +4,7 @@
 
 <h3 align="center">Hand-woven software. <em>Built for fun.</em></h3>
 
-<p align="center">Mac apps and games, made in France. The apps are ready to download below.</p>
+<p align="center">Mac apps and games, made in France.</p>
 
 <p align="center"><a href="https://tissbyte.github.io"><img src="https://raw.githubusercontent.com/TissByte/.github/main/profile/website.svg" alt="Visit the website" width="244" /></a></p>
 
